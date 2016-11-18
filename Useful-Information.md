@@ -1,5 +1,14 @@
 [Armbian (Debian for Orange PI)](#armbian-(debian-for-orange-pi))<br>
+[I2S audio on Orange PI](#i2s-audio-on-orange-pi)<br>
+[Infrared remote control with LIRC](#infrared-remote-control-with-lirc)<br>
+[Wiring-Pi + Python on Orange PI](#wiring-pi-+-python-on-orange-pi)<br>
+[MPD Python](#mpd-python)<br>
+[Python Imaging](#python-imaging)<br>
+[OLED Display Python](#oled-display-python)<br>
+[How to read rotary encoder](#how-to-read-rotary-encoder)<br>
+[Airplay](#airplay)<br>
 [Spotify Connect](#spotify-connect)<br>
+[](#)<br>
 
 ### Armbian (Debian for Orange PI)
 - General doku - https://docs.armbian.com/
@@ -20,6 +29,15 @@
 
 ### MPD Python
 - https://pythonhosted.org/python-mpd2/
+
+### Python Imaging
+- http://effbot.org/imagingbook/introduction.htm
+
+### OLED Display Python
+- https://learn.adafruit.com/ssd1306-oled-displays-with-raspberry-pi-and-beaglebone-black/usage
+
+### How to read rotary encoder
+- http://playground.arduino.cc/Main/RotaryEncoders
  
 ### Airplay
 - http://www.raspberry-pi-geek.de/Magazin/2015/01/Raspberry-Pi-als-AirPlay-Server-im-Heimnetz
