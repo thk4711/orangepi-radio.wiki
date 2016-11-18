@@ -1,4 +1,5 @@
 [Armbian (Debian for Orange PI)](#armbian-(debian-for-orange-pi))<br>
+[Spotify Connect](#spotify-connect)<br>
 
 ### Armbian (Debian for Orange PI)
 - General doku - https://docs.armbian.com/
