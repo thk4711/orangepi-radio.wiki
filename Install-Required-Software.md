@@ -48,7 +48,7 @@ to
 [pcm0]
 daudio_used = 1
 ```
-now we have to convert the fix file back to the binary format
+now we have to convert the fex file back to the binary format
 ```
 fex2bin script.fex script.bin
 ```
