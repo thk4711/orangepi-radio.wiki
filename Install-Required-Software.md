@@ -80,3 +80,48 @@ sudo python setup.py install
 sudo sed -i 's/\#gpio_sunxi/gpio_sunxi/g' /etc/modules
 sudo modprobe gpio_sunxi
 ```
+
+### Python Input Event Interface
+```
+pip install evdev
+```
+
+### MPD and python support
+```
+apt-get install mpd
+apt-get install mpc
+apt-get install python-mpd
+```
+
+### Install adafruit SSD1306 python libs
+```
+cd /install
+apt-get install build-essential python-pip
+pip install Adafruit_BBIO
+apt-get install python-imaging python-smbus
+apt-get install git
+git clone https://github.com/adafruit/Adafruit_Python_SSD1306.git
+cd Adafruit_Python_SSD1306
+python setup.py install
+```
+
+### Python WIFI lib
+```
+apt-get install libiw-dev
+pip install iwlib
+```
+
+### Shairport
+```
+cd /install
+apt-get install libssl-dev libavahi-client-dev libasound2-dev avahi-daemon
+git clone https://github.com/abrasive/shairport.git
+cd shairport
+./configure
+make
+make install
+cp scripts/debian/init.d/shairport /etc/init.d/
+cp scripts/debian/default/shairport /etc/default/
+```
+
+
