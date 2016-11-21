@@ -14,4 +14,18 @@ systemctl status lirc
 ``` 
 
 ### First test with a remote
+First we want to make sure that the lirc device is receiving data. Therefore we first stop the lircd.
+```
+systemctl stop lirc
+```
+Then use the following command to show what raw data lirc is receiving
+```
+mode2 -d /dev/lirc0
+```
+Now press some buttons on the remote and you should see something like this
+```
+bla bal bla
+```
+
+
 
