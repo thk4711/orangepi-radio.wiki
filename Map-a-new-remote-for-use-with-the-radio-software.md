@@ -1,3 +1,11 @@
+[Basic setup](#basic-setup)<br>
+[First test with a remote](#first-test-with-a-remote)<br>
+[Mapping Keys to create lircd.conf](#mapping-keys-to-create-lircd.conf)<br>
+[Test the mapping](#test-the-mapping)<br>
+[Create actions](#create-actions)<br>
+[Verify input events](#verify-input-events)<br>
+[](#)<br>
+
 The following procedure assumes that you are root ;-)
 ### Basic setup
 The orange pi already does come with a infrared receiver. There is no need for additional Hardware on the receiver side. As a remote you can use most infrared remotes. They should have at least 6 buttons. Also old ones from a broken device would mostly work.
