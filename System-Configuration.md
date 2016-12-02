@@ -13,6 +13,24 @@ apt-get upgrade
 reboot
 ```
 
+### Disable 2 cores and GPU
+Since we do not connect a monitor and since the radio will not need more that 2 cores we can disable the not needed components. This also will make sure to keep the power consumption well below the 1A. First download the h3 consumption tool and make it executable.
+```
+wget -q -O /usr/local/bin/h3consumption "https://raw.githubusercontent.com/igorpecovnik/lib/master/scripts/h3consumption"
+chmod 755 /usr/local/bin/h3consumption
+```
+
+To get a list with all the options you can type:
+```
+h3consumption -H
+```
+
+To disable the GPU and 2 cores:
+```
+h3consumption -g off -c 2
+reboot
+```
+
 ### Enable I2S audio Interface
 In order to do that you have to change the boot configuration in /boot/script.bin
 
