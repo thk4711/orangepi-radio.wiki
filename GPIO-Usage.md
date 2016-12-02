@@ -14,7 +14,7 @@
 | SCLK    | unused           |   23   |   24   | CE0     | unused            |
 | 0V      | GND Encoder 1    |   25   |   26   | GPIO.11 | Encoder 2 Button  |
 | BCK     | I2S BCK          |   27   |   28   | LRCK    | I2S LRCK          |
-| GPIO.21 | unused           |   29   |   30   | 0V      | GND Encoder 2     |
+| GPIO.21 | Power switch     |   29   |   30   | 0V      | GND Encoder 2     |
 | GPIO.22 | Encoder 1 Pin 1  |   31   |   32   | RTS1    | unused            |
 | GPIO.23 | Encoder 1 Pin 2  |   33   |   34   | 0V      | unused            |
 | GPIO.24 | Encoder 1 Button |   35   |   36   | CTS1    | unused            |
