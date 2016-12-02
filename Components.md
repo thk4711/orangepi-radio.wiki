@@ -36,5 +36,5 @@ https://www.aliexpress.com/item/120pc-M3-Brass-Spacer-Standoff-Screw-Nut-Assortm
 The case is just a kitchen container I got from my grocery store. Since it is translucent the IR remote is working without a problem.
 
 ### Jumper wires
-If you don't have any
+If you don't have any<br>
 https://www.aliexpress.com/item/40pcs-lot-10cm-2-54mm-1pin-feMale-to-feMale-jumper-wire-Dupont-cable/32226515120.html
