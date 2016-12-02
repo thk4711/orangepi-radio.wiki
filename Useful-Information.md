@@ -19,8 +19,6 @@
 - https://forum.armbian.com/index.php/topic/759-tutorial-i2s-on-orange-pi-h3/
 
 ### Infrared remote control with LIRC
-- Hardware for LIRC and kernel konfiguration - http://aron.ws/projects/lirc_rpi/
-- LIRC on non default GPIO - http://www.forum-raspberrypi.de/Thread-lirc-auf-anderen-gpio-port-legen
 - general HOWTO - http://indibit.de/raspberry-pi-mit-apple-remotelirc-python-scripte-steuern/
 - general lirc setup: http://aron.ws/projects/lirc_rpi/
 
