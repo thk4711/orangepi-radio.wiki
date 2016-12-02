@@ -31,3 +31,10 @@ https://www.aliexpress.com/item/5pcs-KCD1-perforate-21-x-15-mm-6-pin-2-positions
 ### Spacers
 Just in case you don't have any this is a good set<br>
 https://www.aliexpress.com/item/120pc-M3-Brass-Spacer-Standoff-Screw-Nut-Assortment-Kit-Free-Box-with-Free-Shipping/2055128849.html
+
+### Case
+The case is just a kitchen container I got from my grocery store. Since it is translucent the IR remote is working without a problem.
+
+### Jumper wires
+If you don't have any
+https://www.aliexpress.com/item/40pcs-lot-10cm-2-54mm-1pin-feMale-to-feMale-jumper-wire-Dupont-cable/32226515120.html
