@@ -24,3 +24,6 @@ https://www.aliexpress.com/item/5pcs-lot-KY-040-Rotary-Encoder-sensor-Module-for
 
 ### RCA Connector
 https://www.aliexpress.com/item/Sindax-RCA-Panel-Mount-connector-RCA-Female-Socket-rca-Panel-Mount-Audio-Socket-Plug-connector-Bulkhead/32576650638.html
+
+### Power Switch
+https://www.aliexpress.com/item/5pcs-KCD1-perforate-21-x-15-mm-6-pin-2-positions-boat-rocker-switch-ON-OFF/32662789727.html
