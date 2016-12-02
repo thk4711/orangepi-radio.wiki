@@ -12,7 +12,7 @@ https://www.aliexpress.com/item/Free-Shipping-1pc-digital-amplifier-board-Y148-1
 
 ### DAC ES9023
 One of the cheepest I could find but still very good sound quality.<br>
-http://www.ebay.com/itm/Audiophonics-DAC-Sabre-ES9023-I2S-vers-Analogique-24bit-192KHZ-ll-/301441579838
+https://www.aliexpress.com/item/New-Details-about-Wholesale-Audio-phonics-DAC-Sabre-ES9023-I2S-vers-Analogique-24bit-192KHZ/32709165070.html
 
 ### OLED Display
 Very small but very readable because of the resolution.<br>
