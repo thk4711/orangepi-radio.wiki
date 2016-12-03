@@ -258,7 +258,7 @@ pip install iwlib
 ```
 
 ### Shairport
-That is a software that is a Apple AirPlay audio target. It will show up in the AirPlay section on your I devices.
+Shairport is a software that is a Apple AirPlay audio target. It will show up in the AirPlay section on your I devices.
 ```
 cd /install
 apt-get install libssl-dev libavahi-client-dev libasound2-dev avahi-daemon
