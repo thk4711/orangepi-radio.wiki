@@ -10,6 +10,7 @@
 [Install adafruit SSD1306 python libs](#install-adafruit-ssd1306-python-libs)<br>
 [Python WIFI lib](#python-wifi-lib)<br>
 [Shairport](#shairport)<br>
+[Spotify Connect](#spotify-connect)<br>
 
 This page will describe how you get from an "empty" Orange Pi Lite to a device which is fully configured for this streaming client. All config files we are editing are also in the git repository under os-files. But I show the relevant changes here to get a better understanding. 
 
