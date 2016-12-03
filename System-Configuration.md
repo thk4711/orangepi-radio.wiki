@@ -227,10 +227,10 @@ We need to configure mpd to use the output device with software volume control. 
 ```
 audio_output {
         type            "alsa"
-	name            "Sound Card"
+        name            "Sound Card"
         options         "dev=dmixer"
         mixer_type      "software"
-	format          "*:32:2"
+        format          "*:32:2"
 }
 ```
 
