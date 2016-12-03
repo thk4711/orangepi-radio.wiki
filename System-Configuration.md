@@ -1,3 +1,12 @@
+[First steps](#first-steps)<br>
+[Disable 2 cores and GPU](#disable-2-cores-and-gpu)<br>
+[Enable I2S audio Interface](#enable-i2s-audio-interface)<br>
+[Install Wiring Pi and Python support](#install-wiring-pi-and-python-support)<br>
+[Python Input Event Interface](#python-input-event-interface)<br>
+[Install adafruit SSD1306 python libs](#install-adafruit-ssd1306-python-libs)<br>
+[Python WIFI lib](#python-wifi-lib)<br>
+[Shairport](#shairport)<br>
+
 ### First steps
 - Start with a JESSIE server image from the [Armbian download page](https://www.armbian.com/orange-pi-lite/)
 - configure the network 
@@ -75,7 +84,7 @@ After a reboot I2S audio is enabled. The following pins will be used for it:
 - 28: LRCK
 - 37: DATA
 
-### Install Wiring-Pi + Python support
+### Install Wiring Pi and Python support
 
 #### install build requirements
 ```
