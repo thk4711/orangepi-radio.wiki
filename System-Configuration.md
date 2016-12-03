@@ -1,4 +1,5 @@
 [First steps](#first-steps)<br>
+[Clone the git repo of the radio software](#clone-the-git-repo-of-the-radio-software)<br>
 [Disable 2 cores and GPU](#disable-2-cores-and-gpu)<br>
 [Enable I2S audio Interface](#enable-i2s-audio-interface)<br>
 [Install Wiring Pi and Python support](#install-wiring-pi-and-python-support)<br>
@@ -28,7 +29,7 @@ apt-get install git
 reboot
 ```
 
-### clone the git repo of the radio software
+### Clone the git repo of the radio software
 ```
 cd /install
 git clone https://github.com/thk4711/orangepi-radio
