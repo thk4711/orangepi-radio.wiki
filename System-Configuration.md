@@ -3,10 +3,14 @@
 [Enable I2S audio Interface](#enable-i2s-audio-interface)<br>
 [Install Wiring Pi and Python support](#install-wiring-pi-and-python-support)<br>
 [Python Input Event Interface](#python-input-event-interface)<br>
+[Configuring digital volume control in ALSA](#configuring-digital-volume-control-in-alsa)<br>
 [MPD and python support](#mpd-and-python-support)<br>
+[Configure mpd audio output](#configure-mpd-audio-output)<br>
 [Install adafruit SSD1306 python libs](#install-adafruit-ssd1306-python-libs)<br>
 [Python WIFI lib](#python-wifi-lib)<br>
 [Shairport](#shairport)<br>
+
+This page will describe how you get from an "empty" Orange Pi Lite to a device which is fully configured for this streaming client. All config files we are editing are also in the git repository under os-files. But I show the relevant changes here to get a better understanding. 
 
 ### First steps
 - Start with a JESSIE server image from the [Armbian download page](https://www.armbian.com/orange-pi-lite/)
@@ -20,7 +24,14 @@ cd /install
 ```
 apt-get update
 apt-get upgrade
+apt-get install git
 reboot
+```
+
+### clone the git repo of the radio software
+```
+cd /install
+git clone https://github.com/thk4711/orangepi-radio
 ```
 
 ### Disable 2 cores and GPU
@@ -117,11 +128,109 @@ sudo modprobe gpio_sunxi
 pip install evdev
 ```
 
+### Configuring digital volume control in ALSA
+Since the I2S DAC does not allow to control the volume with software we need to configure ALSA to do that for us. Therefore we need to change /etc/asound.conf file.
+```
+# the I2S sound device
+    pcm.real {
+      type hw
+      card 1
+      device 0
+    }
+
+    #support  the ipc stuff is needed for permissions, etc.
+    pcm.dmixer {
+      type dmix
+      ipc_key 1024
+      ipc_perm 0666
+      slave.pcm "real"
+      slave {
+        period_time 0
+        period_size 1024
+        buffer_size 8192
+        rate 44100
+      }
+      bindings {
+        0 0
+        1 1
+      }
+    }
+
+    ctl.dmixer {
+      type hw
+      card 1
+      }
+
+    # software volume
+    pcm.softvol {
+      type softvol
+      slave.pcm "dmixer"
+      control {
+        name "Software"
+        card 1
+      }
+    }
+    # mpd volume control
+    pcm.mpdvol {
+      type softvol
+      slave.pcm "dmixer"
+      control {
+        name "MPD"
+        card 1
+      }
+    }
+    # ctrl for mpd volume
+    ctl.mpdvol {
+      type hw
+      card 1
+    }
+
+    # input
+    pcm.input {
+            type dsnoop
+            ipc_key 3129398
+            ipc_key_add_uid false
+            ipc_perm 0660
+            slave.pcm "810"
+    }
+    # duplex device
+    pcm.duplex {
+            type asym
+            playback.pcm "softvol"
+            capture.pcm "input"
+    }
+
+    # default devices
+    pcm.!default {
+      type plug
+      slave.pcm "duplex"
+    }
+
+    # for oss devices
+    pcm.dsp0 {
+      type plug
+      slave.pcm "duplex"
+    }
+
+```
+
 ### MPD and python support
 ```
 apt-get install mpd
 apt-get install mpc
 apt-get install python-mpd
+```
+
+### Configure mpd audio output
+We need to configure mpd to use the output device with software volume control. For some reason the I2S audio output on the Orange Pi seems to have a problem with 24bit audio (which seems to be the default of mpd). We need to force mpd to generate 32bit 2 channel audio in order to avoid that. Edit the audio_output section on /etc/mpd.conf like this:
+```
+audio_output {
+        type            "alsa"
+	name            "Sound Card"
+        options         "dev=dmixer"
+        mixer_type      "software"
+	format          "*:32:2"
+}
 ```
 
 ### Install adafruit SSD1306 python libs
