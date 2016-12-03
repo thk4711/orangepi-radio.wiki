@@ -291,11 +291,11 @@ There are several ways to get Spotify connect installed. If you want to get the 
 I decided to use the packaged release. This does nor require to install docker for the docker release. The installation from source somehow did not work for me. Here are the steps I used:
 
 - setup Zeroconf
-If you do not want to start the Spotify Connect with your Spotify credentials there is a way to automate that with Zeroconf.
+If you do not want to start the Spotify Connect with your Spotify credentials there is a way to automate that with Zeroconf. In order to get that working you have to install the install avahi-utils package.
 ```
 apt-get install avahi-utils
 ```
-In order to get that working you have to install the install avahi-utils package and create a systemd unit file which is announcing the service. This unit file is /etc/systemd/system/spotify-avahi.service
+- Now create a systemd unit file which is announcing the service. This unit file is /etc/systemd/system/spotify-avahi.service
 ```
 [Unit]
 Description=Spotify Connect Zeroconf
