@@ -3,6 +3,7 @@
 [Enable I2S audio Interface](#enable-i2s-audio-interface)<br>
 [Install Wiring Pi and Python support](#install-wiring-pi-and-python-support)<br>
 [Python Input Event Interface](#python-input-event-interface)<br>
+[MPD and python support](#mpd-and-python-support)<br>
 [Install adafruit SSD1306 python libs](#install-adafruit-ssd1306-python-libs)<br>
 [Python WIFI lib](#python-wifi-lib)<br>
 [Shairport](#shairport)<br>
