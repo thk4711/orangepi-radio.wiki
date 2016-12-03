@@ -56,18 +56,18 @@ reboot
 ### Enable I2S audio Interface
 In order to do that you have to change the boot configuration in /boot/script.bin
 
-#### make a backup copy of the file  
+- make a backup copy of the file  
 ```
 cd /boot
 cp script.bin script.backup
 ```
 
-#### convert the bin to human readable fex file  
+- convert the bin to human readable fex file  
 ```
 bin2fex script.bin script.fex
 ```
 
-#### open script.fex file in editor and do the following changes  
+- open script.fex file in editor and do the following changes  
 Now change the following Entries (this will disable the 2nd i2c bus):
 ```
 [twi1]
@@ -99,16 +99,16 @@ After a reboot I2S audio is enabled. The following pins will be used for it:
 
 ### Install Wiring Pi and Python support
 
-#### install build requirements
+- install build requirements
 ```
 sudo apt-get install python-dev python-setuptools swig -y
 cd /install
 ```
-#### download fork of the wiringpy-python build that contains submodile to wiringOP library
+- download fork of the wiringpy-python build that contains submodile to wiringOP library
 ```
 git clone --recursive https://github.com/lanefu/WiringPi-Python-OP.git
 ```
-#### build C and install both Wiring Pi C library and Python
+- build C and install both Wiring Pi C library and Python
 ```
 cd WiringPi-Python-OP
 cd WiringPi/
@@ -118,7 +118,7 @@ export CFLAGS="-lwiringPi -lwiringPiDev"
 swig2.0 -python wiringpi.i
 sudo python setup.py install
 ```
-#### enable gpio kernel module
+- enable gpio kernel module
 ```
 sudo sed -i 's/\#gpio_sunxi/gpio_sunxi/g' /etc/modules
 sudo modprobe gpio_sunxi
